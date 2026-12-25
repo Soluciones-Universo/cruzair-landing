@@ -1,0 +1,14 @@
+.bar {
+  display: flex;
+  height: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #72727b;
+  margin: 8px 0 18px;
+}
+.bar span {
+  background: #bdac8b;
+  width: 100%;
+  transform-origin: left;
+  transition: scale 0.4s ease-out;
+}
